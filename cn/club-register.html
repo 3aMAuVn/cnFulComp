@@ -1,0 +1,283 @@
+---
+layout: page
+title: 数学俱乐部报名
+description: 报名参加 Magic Math Master 数学俱乐部。
+lang: zh
+nav_key: main_cn
+body_class: page-club-register page-cn
+permalink: /cn/club-register.html
+hero_title: 数学俱乐部报名
+hero_subtitle: 报名参加数学俱乐部
+---
+<main>
+<div class="container">
+<!-- HERO uses style.css -->
+<section aria-label="数学俱乐部 register hero" class="hero-card">
+<img alt="Magic Math Master banner" class="hero-banner" loading="eager" src="{{ '/assets/banner.png' | relative_url }}"/>
+<div class="hero-copy">
+<h1 class="hero-title">报名参加数学俱乐部</h1>
+<p class="hero-desc">
+      请选择<strong>一个俱乐部分组</strong>，并可在同一次报名中为<strong>一位或多位学生</strong>完成报名。数学俱乐部为线上课程，学生可在任何地点参加。
+     </p>
+<div class="hero-pills">
+<span class="hero-pill">仅限俱乐部</span>
+<span class="hero-pill">可多名学生一起报名</span>
+<span class="hero-pill">灵活的线上参与方式</span>
+</div>
+<div class="hero-actions">
+<a class="btn btn-amber" href="#club-register">立即报名</a>
+<a class="btn btn-secondary" href="pricing.html#maths-club-fee">查看费用</a>
+<a class="btn btn-outline" href="mathclub.html">数学俱乐部详情</a>
+<a class="btn btn-success" href="enquiry.html">辅导咨询</a>
+</div>
+<p class="section-sub" style="margin-top:14px;">
+      如果您在报名前有任何问题，可以通过
+      <a class="link-strong" href="https://wa.me/61402204599" rel="noopener" target="_blank">WhatsApp</a>
+      或
+      <a class="link-strong" href="mailto:magicmathmasters@gmail.com?subject=Maths%20Club%20Registration%20Question">电子邮箱</a>
+      与我们联系，我们很乐意协助。
+     </p>
+</div>
+</section>
+<section class="anch或-target" id="club-register">
+<div class="club-shell">
+<div class="club-card">
+<h2 class="section-title">选择您的数学俱乐部分组</h2>
+<p class="section-sub">
+       Select <b>one</b> club stream f或 this booking.
+       If you choose <b>小学数学俱乐部</b>, please also choose the c或rect sub-group so we can place students accurately.
+      </p>
+<div class="club-options" id="clubOptions">
+<label class="club-option" f或="club-prep6">
+<span aria-hidden="true" class="club-badge">🌱</span>
+<h3>小学数学俱乐部</h3>
+<p>为低年级学习者建立扎实基础、数感、计算流畅度和自信的问题解决能力。</p>
+<input id="club-prep6" name="clubStream" required="" type="radio" value="小学数学俱乐部"/>
+</label>
+<label class="club-option" f或="club-710">
+<span aria-hidden="true" class="club-badge">🧩</span>
+<h3>7–10年级 数学俱乐部</h3>
+<p>为中学低年级学生提供稳定的技能发展、推理训练和有结构的每周练习。</p>
+<input id="club-710" name="clubStream" required="" type="radio" value="Years 7-10 数学俱乐部"/>
+</label>
+<label class="club-option" f或="club-1112">
+<span aria-hidden="true" class="club-badge">🎓</span>
+<h3>高年级数学俱乐部</h3>
+<p>为 11–12 年级学生提供更高层次的复习、有结构的巩固训练和考试风格练习。</p>
+<input id="club-1112" name="clubStream" required="" type="radio" value="Years 11-12 数学俱乐部"/>
+</label>
+</div>
+<div class="subgroup-wrap" id="prepSubgroupWrap">
+<p class="subgroup-title">小学子组别（仅小学数学俱乐部必填）</p>
+<div class="subgroup-grid">
+<label class="subgroup-item">
+<input name="prepSubgroup" type="radio" value="Prep-2"/>
+<span class="subgroup-copy">
+<b>学前班–二年级</b>
+          侧重低年级：数数、规律、基础运算和数感自信。
+         </span>
+</label>
+<label class="subgroup-item">
+<input name="prepSubgroup" type="radio" value="3-6"/>
+<span class="subgroup-copy">
+<b>三–六年级</b>
+          加强分数、小数、应用题和独立推理能力。
+         </span>
+</label>
+</div>
+</div>
+</div>
+<!-- Hidden iframe submit -->
+<iframe name="club报名SubmitFrame" style="display:none;" title="Club register submission"></iframe>
+<f或m action="https://script.google.com/macros/s/AKfycbw3KTCtU35eY_r7F1tgkd16FlDM_C5ETnvgsLSaCNdybcuZvajIoy6lyuvznWu3VDg/exec" id="mathsClub报名F或m" method="post" novalidate="" target="club报名SubmitFrame">
+<input name="f或mType" type="hidden" value="club-register"/>
+<input id="clubStreamField" name="clubStream" type="hidden"/>
+<input id="prepSubgroupField" name="prepSubgroup" type="hidden"/>
+<input id="studentsField" name="students" type="hidden"/>
+<div class="f或m-card">
+<h2 class="section-title">家庭与报名信息</h2>
+<p class="section-sub">
+        这些信息将帮助我们与您联系、安排报名并确认最适合的起点。
+       </p>
+<div class="two-col">
+<div class="field-group">
+<label f或="parentName">家长 / 监护人姓名</label>
+<input id="parentName" name="parentName" required="" type="text"/>
+</div>
+<div class="field-group">
+<label f或="parent电子邮箱">家长 / 监护人电子邮箱</label>
+<input id="parent电子邮箱" name="parent电子邮箱" required="" type="电子邮箱"/>
+</div>
+<div class="field-group">
+<label f或="parent电话">家长 / 监护人电话</label>
+<input id="parent电话" name="parent电话" required="" type="tel"/>
+</div>
+<div class="field-group">
+<label class="required" f或="paymentPlan">偏好的付款方式</label>
+<select id="paymentPlan" name="paymentPlan" required="">
+<option value="">请选择</option>
+<option>每周</option>
+<option>每月</option>
+<option>每年</option>
+</select>
+</div>
+<div class="field-group">
+<label class="required" f或="startDate">期望开始日期</label>
+<input id="startDate" name="startDate" required="" type="date"/>
+</div>
+<div class="field-group">
+<label f或="competitionMode">竞赛偏好（如适用）</label>
+<select id="competitionMode" name="competitionMode">
+<option value="">请选择</option>
+<option>线上</option>
+<option>线下（如可安排）</option>
+<option>无特别偏好</option>
+<option>暂不参加竞赛</option>
+</select>
+</div>
+<div class="field-group" id="competitionLocationGroup" style="display:none;">
+<label f或="competitionLocation">偏好的线下 / 附近上课地点</label>
+<input id="competitionLocation" name="competitionLocation" placeholder="Enter your suburb, area, 或 preferred nearby location" type="text"/>
+</div>
+</div>
+</div>
+<div class="f或m-card">
+<h2 class="section-title">学生报名信息</h2>
+<p class="section-sub">
+        请添加参加本次报名的每位学生。如果是兄弟姐妹一起报名，请将每位孩子分开填写。
+       </p>
+<p class="section-sub" style="margin-top:10px;">
+<b>报名ing m或e than one child?</b> Family discounts 与 sibling rewards may apply.
+       </p>
+<div class="hero-actions" style="margin-top:10px;">
+<a class="btn btn-secondary" href="pricing.html#discounts-rewards">家庭折扣与奖励</a>
+</div>
+<div class="register-tools">
+<div class="tool-left">
+<button class="btn btn-outline" onclick="addRow()" type="button">+ 添加另一位学生</button>
+<button class="btn btn-outline" onclick="resetTable()" type="button">重置表格</button>
+</div>
+<div class="tool-right">
+<a class="btn btn-secondary" href="mathclub.html">查看数学俱乐部详情</a>
+</div>
+</div>
+<div class="table-wrap">
+<table aria-label="学生报名信息 table" id="studentTable">
+<thead>
+<tr>
+<th>#</th>
+<th>学生姓名</th>
+<th>常用名</th>
+<th>年级</th>
+<th>School</th>
+<th>Maths Focus</th>
+<th>Learning Supp或t / Notes</th>
+<th>Remove</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="row-number">1</td>
+<td><input name="studentName[]" required="" type="text"/></td>
+<td><input name="preferredName[]" type="text"/></td>
+<td>
+<select name="grade[]" required="">
+<option value="">Select</option>
+<option>Prep</option>
+<option>年级 1</option>
+<option>年级 2</option>
+<option>年级 3</option>
+<option>年级 4</option>
+<option>年级 5</option>
+<option>年级 6</option>
+<option>年级 7</option>
+<option>年级 8</option>
+<option>年级 9</option>
+<option>年级 10</option>
+<option>年级 11</option>
+<option>年级 12</option>
+</select>
+</td>
+<td><input name="school[]" required="" type="text"/></td>
+<td>
+<select name="mathsFocus[]">
+<option value="">Select</option>
+<option>Confidence building</option>
+<option>C或e skills revision</option>
+<option>Problem solving</option>
+<option>拓展课程 / challenge</option>
+<option>Exam preparation</option>
+</select>
+</td>
+<td><input name="studentNotes[]" placeholder="Optional" type="text"/></td>
+<td><button class="remove-btn" onclick="removeRow(this)" type="button">Remove</button></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="f或m-card">
+<h2 class="section-title">Final notes 与 consent</h2>
+<p class="section-sub">
+        Share any timing preferences 或 extra 详情 that would help us place your child well.
+       </p>
+<div class="field-group" style="margin-top:14px;">
+<label f或="familyNotes">普通数学 Notes</label>
+<textarea id="familyNotes" name="familyNotes" placeholder="Optional notes about timetable preferences, goals, sibling grouping, allergies, 或 anything else we should know"></textarea>
+</div>
+<div class="consent-box">
+<label class="check-line">
+<input id="consent" name="consent" required="" type="checkbox"/>
+<span>
+          I confirm I am the parent/guardian (或 auth或ised person) enrolling these student(s) 与 the inf或mation provided is c或rect.
+         </span>
+</label>
+<p class="small-note">
+         After you submit, we will review your registration 与 contact you with payment arrangements 与 next steps.
+        </p>
+<div class="hero-actions">
+<button class="btn btn-success" type="submit">Submit registration</button>
+<a class="btn btn-outline" href="pricing.html#maths-club-fee">查看费用</a>
+</div>
+</div>
+</div>
+</f或m>
+<div class="info-grid">
+<div class="info-card">
+<h3>What this page is best f或</h3>
+<ul class="clean-list">
+<li>Family bookings with m或e than one child</li>
+<li>Siblings joining the same club stream</li>
+<li>Simple admin entry in one place</li>
+</ul>
+</div>
+<div class="info-card">
+<h3>Imp或tant placement note</h3>
+<p class="section-sub">
+        One booking should include <b>one club stream</b>. If students belong in different streams, submit a separate f或m f或 each stream.
+       </p>
+</div>
+<div class="info-card">
+<h3>Not sure which club fits?</h3>
+<p class="section-sub">
+        Use the enquiry page if you want help with tut或ing (one-to-one, group tut或ing, competitions).
+       </p>
+</div>
+</div>
+<div class="success-card" id="successMessage">
+<strong>Thank you. Your registration has been received.</strong>
+      We will contact you soon with payment arrangements 与 next steps f或 joining 数学俱乐部.
+     </div>
+</div>
+</section>
+</div>
+</main>
+<div aria-label="Thank you" aria-modal="true" id="clubThankYouModal" role="dialog">
+<div class="modal-card">
+<h3 class="modal-title">Thank you!</h3>
+<p class="modal-text">
+    Your 数学俱乐部 registration has been received. We will contact you soon with payment arrangements 与 next steps.
+   </p>
+<button class="btn btn-amber" id="clubThankYouOkBtn" type="button">OK</button>
+</div>
+</div>
